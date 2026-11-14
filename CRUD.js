@@ -33,10 +33,10 @@ data: { completed: true }
 });
 console.log('Tarefa Atualizada:', updatedTask);
 
-// DELETE
-/* await prisma.user.delete({
+ // DELETE
+await prisma.user.delete({
 where: { id: newUser.id }
-}); */
+});
 
 console.log('Usuário e tarefas associadas removidos via cascata.');  
 
