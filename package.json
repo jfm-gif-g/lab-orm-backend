@@ -11,7 +11,8 @@
   "type": "commonjs",
   "allowScripts": {
     "@prisma/engines@7.10.1": true,
-    "prisma@7.10.1": true
+    "prisma@7.10.1": true,
+    "node-gyp-build@4.8.4": true
   },
   "devDependencies": {
     "@prisma/client": "^6.19.3",
